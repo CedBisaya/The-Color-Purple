@@ -1,0 +1,435 @@
+<!-- resources/views/color-purple-blog.blade.php -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Empowerment in The Color Purple | PurpleVoice Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        dark: '#020617'
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: #020617;
+            color: #F8FAFC;
+        }
+
+        /* Animation System */
+        .animate-up,
+        .animate-left {
+            opacity: 0;
+            transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+
+        .animate-up {
+            transform: translateY(30px);
+        }
+
+        .animate-left {
+            transform: translateX(40px);
+        }
+
+        .reveal {
+            opacity: 1 !important;
+            transform: translate(0, 0) !important;
+        }
+
+        .delay-1 { transition-delay: .1s; }
+        .delay-2 { transition-delay: .2s; }
+        .delay-3 { transition-delay: .3s; }
+        .delay-4 { transition-delay: .4s; }
+        .delay-5 { transition-delay: .5s; }
+
+        .text-gradient {
+            background: linear-gradient(90deg, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body class="font-sans">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-dark/90 backdrop-blur border-b border-primary/20">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#" class="font-serif text-xl font-bold hover:text-primary transition">
+            The Color <span class="text-gradient">Purple</span>
+        </a>
+        <nav class="hidden sm:flex gap-6 text-sm text-slate-300">
+            <a href="#themes" class="hover:text-primary">Themes</a>
+            <a href="#impact" class="hover:text-primary">Impact</a>
+            <a href="#author" class="hover:text-primary">Author</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-20 pb-28 text-center">
+    <div class="max-w-4xl mx-auto px-6 space-y-6">
+        <p class="text-xs uppercase tracking-widest text-primary animate-up">
+            Literary Analysis · Inspiration
+        </p>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight animate-up delay-1">
+            From Celie to Queen:
+            <span class="text-gradient block">The Voice of the Black Girl’s Journey</span>
+        </h1>
+
+        <p class="text-slate-300 max-w-2xl mx-auto animate-up delay-2">
+            Alice Walker’s <em>The Color Purple</em> is a timeless testament to resilience,
+            sisterhood, and the power of a Black woman reclaiming her voice.
+        </p>
+
+        <div class="flex justify-center gap-3 text-xs animate-up delay-3">
+            <span class="px-4 py-1 rounded-full border border-primary/40 bg-primary/10">
+                Alice Walker
+            </span>
+            <span class="px-4 py-1 rounded-full border border-primary/40 bg-primary/10">
+                Published 1982
+            </span>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE IMAGE -->
+<section class="relative h-[28rem]">
+<img
+    src="assests/color-purple.png"
+    alt="The Color Purple – Empowerment Visual"
+    class="absolute inset-0 w-full h-full object-cover"
+/>
+
+    <div class="absolute inset-0 bg-dark/60"></div>
+</section>
+
+<!-- MAIN CONTENT -->
+<div class="max-w-7xl mx-auto px-6 py-20 flex flex-col md:flex-row gap-12">
+
+    <!-- ARTICLE -->
+    <main class="md:w-3/4 space-y-20">
+
+        <!-- SECTION 1 -->
+        <section id="story-foundation" class="space-y-6">
+            <h2 class="font-serif text-3xl font-bold border-l-4 border-primary pl-4 animate-up">
+                Finding the Pen: Celie’s Epistolary Foundation
+            </h2>
+
+            <p class="text-slate-300 animate-up delay-1">
+                Told entirely through letters, <em>The Color Purple</em> grants readers
+                unfiltered access to Celie’s inner world—her pain, fear, and eventual awakening.
+            </p>
+
+            <blockquote class="border-l-4 border-fuchsia-400 pl-4 italic text-slate-400 animate-up delay-2">
+                Celie’s transformation from silence to self-expression reveals how language
+                becomes a tool of survival and empowerment.
+            </blockquote>
+
+            <div class="grid sm:grid-cols-2 gap-4 pt-4 animate-up delay-3">
+                <div class="bg-dark/80 p-4 rounded-xl border border-primary/30">
+                    <p class="font-semibold text-fuchsia-300">Epistolary Form</p>
+                    <p class="text-sm text-slate-300">
+                        Letters serve as Celie’s private sanctuary and evolving voice.
+                    </p>
+                </div>
+
+                <div class="bg-dark/80 p-4 rounded-xl border border-primary/30">
+                    <p class="font-semibold text-fuchsia-300">Womanist Lens</p>
+                    <p class="text-sm text-slate-300">
+                        Walker centers Black women’s experiences beyond traditional feminism.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        
+<!-- FULL STORY SUMMARY -->
+<section id="full-summary" class="space-y-6">
+
+    <h2 class="font-serif text-3xl font-bold border-l-4 border-primary pl-4 animate-up">
+        The Color Purple: Full Story Summary
+    </h2>
+
+    <p class="text-slate-300 animate-up delay-1">
+        <em>The Color Purple</em> follows the life of Celie, a poor African American girl growing up
+        in rural Georgia in the early twentieth century. The novel is told through Celie’s letters,
+        which she initially writes to God as a way to survive years of abuse and silence. As a child,
+        Celie is repeatedly assaulted by the man she believes to be her father and is later forced
+        into marriage with a widower she refers to as Mister. In this marriage, Celie experiences
+        continued physical, emotional, and psychological abuse, leaving her with little sense of
+        self-worth or personal agency.
+    </p>
+
+    <p class="text-slate-300 animate-up delay-2">
+        Despite her suffering, Celie finds strength through her relationships with other women.
+        Her sister Nettie, who is separated from her early in the story, remains Celie’s emotional
+        anchor. Sofia, Mister’s strong-willed daughter-in-law, introduces Celie to the idea of
+        resistance and self-respect. Most importantly, Shug Avery—a confident blues singer and
+        Mister’s longtime lover—becomes the catalyst for Celie’s transformation. Through Shug,
+        Celie learns about love, desire, and a new understanding of God that is rooted in joy,
+        nature, and self-acceptance rather than fear.
+    </p>
+
+    <p class="text-slate-300 animate-up delay-3">
+        The narrative expands through Nettie’s letters from Africa, where she works as a missionary.
+        These letters reveal painful truths about colonialism, cultural displacement, and the shared
+        struggles of Black communities beyond America. Nettie’s correspondence also uncovers major
+        revelations in Celie’s life: the man who abused her was actually her stepfather, and her
+        children—whom she believed were taken from her—are alive and being raised by missionaries.
+        These discoveries restore Celie’s sense of identity, inheritance, and belonging.
+    </p>
+
+    <p class="text-slate-300 animate-up delay-4">
+        Empowered by this knowledge, Celie leaves Mister and begins an independent life. She starts
+        a successful pants-making business, symbolizing her economic freedom and personal autonomy.
+        Over time, Mister reflects on his past behavior and undergoes his own transformation,
+        seeking redemption rather than control. Celie no longer defines herself through suffering
+        but through creativity, love, and self-respect.
+    </p>
+
+    <p class="text-slate-300 animate-up delay-5">
+        The novel concludes with a joyful reunion of Celie, Nettie, their children, and their chosen
+        family. By the end of the story, Celie has reclaimed her voice, her faith, and her place in
+        the world. <em>The Color Purple</em> ultimately tells a powerful story of survival,
+        healing, and the transformative power of love, sisterhood, and self-discovery.
+    </p>
+
+</section>
+
+<!-- CHARACTERS SECTION -->
+<section id="characters" class="space-y-10">
+
+    <h2 class="font-serif text-3xl font-bold border-l-4 border-primary pl-4 animate-up">
+        Major Characters in <em>The Color Purple</em>
+    </h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- CELIE (GIRL) -->
+        <div class="bg-dark/80 p-6 rounded-xl border border-primary/30 animate-up delay-1">
+
+                        <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=ShugAvery&topType=LongHairBigHair&accessoriesType=Sunglasses&clotheType=GraphicShirt"
+                alt="Shug Avery"
+                class="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+            >
+            <h3 class="text-center font-serif text-xl font-bold text-fuchsia-300">Celie</h3>
+            <p class="text-sm text-slate-300 mt-3 text-center">
+                The protagonist of the novel. Celie begins as a silenced and abused woman but
+                gradually transforms into a confident, independent individual through love,
+                sisterhood, and self-discovery.
+            </p>
+        </div>
+
+        <!-- NETTIE (GIRL) -->
+        <div class="bg-dark/80 p-6 rounded-xl border border-primary/30 animate-up delay-2">
+            <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Nettie&topType=LongHairCurly&clotheType=CollarSweater"
+                alt="Nettie"
+                class="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+            >
+            <h3 class="text-center font-serif text-xl font-bold text-sky-300">Nettie</h3>
+            <p class="text-sm text-slate-300 mt-3 text-center">
+                Celie’s intelligent and compassionate sister. Nettie’s letters provide a broader
+                global perspective and serve as Celie’s emotional lifeline throughout the novel.
+            </p>
+        </div>
+
+        <!-- SHUG AVERY (BEAUTIFUL GIRL) -->
+        <div class="bg-dark/80 p-6 rounded-xl border border-primary/30 animate-up delay-3">
+            <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Celie&topType=LongHairStraight&accessoriesType=None&clotheType=BlazerShirt"
+                alt="Celie"
+                class="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+            >
+            <h3 class="text-center font-serif text-xl font-bold text-emerald-300">Shug Avery</h3>
+            <p class="text-sm text-slate-300 mt-3 text-center">
+                A glamorous blues singer who helps Celie discover love, sexuality, and a new
+                understanding of God rooted in joy and freedom.
+            </p>
+        </div>
+
+        <!-- SOFIA (GIRL) -->
+        <div class="bg-dark/80 p-6 rounded-xl border border-primary/30 animate-up delay-4">
+            <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sofia&topType=LongHairBun&clotheType=Hoodie"
+                alt="Sofia"
+                class="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+            >
+            <h3 class="text-center font-serif text-xl font-bold text-rose-300">Sofia</h3>
+            <p class="text-sm text-slate-300 mt-3 text-center">
+                A fiercely independent woman who refuses submission. Sofia represents resistance
+                against patriarchy and racial oppression.
+            </p>
+        </div>
+
+        <!-- MISTER (BOY) -->
+        <div class="bg-dark/80 p-6 rounded-xl border border-primary/30 animate-up delay-5">
+            <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mister&topType=ShortHairShortFlat&facialHairType=BeardMedium&clotheType=BlazerShirt"
+                alt="Mister"
+                class="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+            >
+            <h3 class="text-center font-serif text-xl font-bold text-slate-200">Mister</h3>
+            <p class="text-sm text-slate-300 mt-3 text-center">
+                Celie’s husband and primary oppressor. Over time, Mister undergoes a moral
+                transformation, learning humility and accountability.
+            </p>
+        </div>
+
+        <!-- HARPO (BOY) -->
+        <div class="bg-dark/80 p-6 rounded-xl border border-primary/30 animate-up delay-5">
+            <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mister&topType=ShortHairShortFlat&facialHairType=BeardMedium&clotheType=Hoodie"
+                alt="Mister"
+                class="w-20 h-20 mx-auto mb-4 rounded-full object-cover"
+            >
+            <h3 class="text-center font-serif text-xl font-bold text-indigo-300">Harpo</h3>
+            <p class="text-sm text-slate-300 mt-3 text-center">
+                Mister’s son, who struggles between traditional masculinity and his love for Sofia,
+                highlighting the novel’s critique of gender roles.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+        <!-- Video Samle SECTION  -->
+        <section id="celie-life" class="space-y-6">
+            <h2 class="font-serif text-3xl font-bold border-l-4 border-primary pl-4 animate-up">
+              Celie’s life sample 
+            </h2>
+
+            <video width="640" height="360" controls **autoplay loop muted**>
+                <source src="assests/This-chicken-is-cold.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section id="themes" class="space-y-6">
+            <h2 class="font-serif text-3xl font-bold border-l-4 border-primary pl-4 animate-up">
+                Sisterhood, Voice, and Liberation
+            </h2>
+
+            <div class="grid lg:grid-cols-2 gap-6 pt-4">
+                <div class="bg-dark/80 p-6 rounded-xl animate-up delay-1">
+                    <h3 class="text-emerald-300 font-semibold mb-2">Sisterhood</h3>
+                    <p class="text-slate-300 text-sm">
+                        Relationships with Shug, Sofia, and Nettie model resistance and love.
+                    </p>
+                </div>
+
+                <div class="bg-dark/80 p-6 rounded-xl animate-up delay-2">
+                    <h3 class="text-sky-300 font-semibold mb-2">Redefining God</h3>
+                    <p class="text-slate-300 text-sm">
+                        Divinity becomes presence, joy, and appreciation—symbolized by purple.
+                    </p>
+                </div>
+
+                <div class="bg-dark/80 p-6 rounded-xl animate-up delay-3">
+                    <h3 class="text-fuchsia-300 font-semibold mb-2">Economic Freedom</h3>
+                    <p class="text-slate-300 text-sm">
+                        Celie’s pants business represents autonomy and self-worth.
+                    </p>
+                </div>
+
+                <div class="bg-dark/80 p-6 rounded-xl animate-up delay-4">
+                    <h3 class="text-fuchsia-300 font-semibold mb-2">Language as Power</h3>
+                    <p class="text-slate-300 text-sm">
+                        AAVE becomes a language of truth, not limitation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section id="impact" class="space-y-6">
+            <h2 class="font-serif text-3xl font-bold border-l-4 border-primary pl-4 animate-up">
+                A Timeless Literary Legacy
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-4 pt-4">
+                <div class="text-center p-4 border border-primary/40 rounded-xl animate-up delay-1">
+                    <p class="text-2xl font-bold text-primary">1983</p>
+                    <p class="text-xs text-slate-400">Pulitzer Prize</p>
+                </div>
+
+                <div class="text-center p-4 border border-primary/40 rounded-xl animate-up delay-2">
+                    <p class="text-2xl font-bold text-primary">1985</p>
+                    <p class="text-xs text-slate-400">Film Adaptation</p>
+                </div>
+
+                <div class="text-center p-4 border border-primary/40 rounded-xl animate-up delay-3">
+                    <p class="text-2xl font-bold text-primary">Womanism</p>
+                    <p class="text-xs text-slate-400">Enduring Theory</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="hidden md:block md:w-1/4">
+        <div class="sticky top-24 p-6 bg-dark/80 border border-primary/30 rounded-xl animate-left delay-3">
+            <h3 class="text-primary font-bold mb-4">Contents</h3>
+            <ul class="space-y-3 text-sm text-slate-300">
+                <li><a href="#story-foundation" class="hover:text-primary">Story Foundation</a></li>
+                <li><a href="#full-summary" class="hover:text-primary">Full Summary</a></li>
+                <li><a href="#characters" class="hover:text-primary">Characters</a></li>
+                <li><a href="#celie-life" class="hover:text-primary">Celie's life before</a></li>
+
+                <li><a href="#themes" class="hover:text-primary">Themes</a></li>
+                <li><a href="#impact" class="hover:text-primary">Impact</a></li>
+            </ul>
+        </div>
+    </aside>
+</div>
+
+<!-- FOOTER -->
+<footer id="author" class="border-t border-primary/20 py-10 text-center text-sm text-slate-400">
+    <p>PurpleVoice Blog © 2025</p>
+    <p>A literary exploration inspired by Alice Walker</p>
+</footer>
+
+<!-- SCROLL ANIMATION -->
+<script>
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('reveal');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.animate-up, .animate-left')
+        .forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
